@@ -1,6 +1,6 @@
 {
-  "ultimaExecucao": "2026-12-16T11:46:28.356Z",
-  "total": 1274,
+  "ultimaExecucao": "2026-12-16T12:01:24.883Z",
+  "total": 1273,
   "buscasConhecidas": [
     "TAG Heuer R$ 1.500-7.000",
     "Omega R$ 4.000-15.000",
@@ -10,9 +10,12 @@
     "Enjoei — Breitling R$ 3.000-10.000"
   ],
   "ultimoSinalDeVida": "2026-12-16",
-  "ultimosAvisosDeErro": {},
+  "ultimosAvisosDeErro": {
+    "TAG Heuer R$ 1.500-7.000": 1797422454105,
+    "Omega R$ 4.000-15.000": 1797422458163,
+    "Breitling R$ 3.000-10.000": 1797422462214
+  },
   "vistos": {
-    "olx-1535588590": 1794830449739,
     "olx-1553312667": 1794831345584,
     "olx-1553322641": 1794833136717,
     "olx-1553325471": 1794834955884,
